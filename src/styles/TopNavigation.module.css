@@ -1,0 +1,90 @@
+/* src/styles/TopNavigation.module.css */
+.topNav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 16px;
+    background-color: var(--color-background-card);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-radius: 12px;
+  }
+
+  
+  .logo {
+    height: 24px;
+  }
+  
+  .navMenu {
+    display: flex;
+    gap: 16px;
+  }
+  
+  .navItem {
+    background: none;
+    border: none;
+    color: var(--color-text-medium);
+    font-size: var(--font-size-medium);
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+    gap: 80px;
+  }
+  
+  .navItem:hover {
+    background-color: var(--color-background-light);
+  }
+  
+  .active {
+    background-color: #01F0D0;
+    color: var(--color-primary);
+    font-weight: 500;
+  }
+  
+  .userProfile {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .doctorInfo {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+  }
+  
+  .doctorName {
+      font-size: var(--font-size-medium);
+      font-weight: 500;
+  }
+  
+  .doctorTitle {
+      font-size: var(--font-size-small);
+      color: var(--color-text-light);
+  }
+  
+  .settingsIcon {
+      width: 24px;
+      height: 24px;
+  }
+  .doctor{
+    width: 24px;
+      height: 24px;
+
+  }
+  
+  .dots {
+    font-size: 24px;
+    cursor: pointer;
+  }
+  .navItemWithIcon {
+    display: flex; 
+    align-items: center; 
+    gap: 8px; 
+  }
+
+  .doctorImage {
+    width: 80%; 
+    height: 80%;
+    object-fit: cover; 
+}

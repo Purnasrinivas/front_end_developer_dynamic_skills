@@ -1,19 +1,64 @@
-import React from 'react';
+import React, { useState } from 'react';
 import ReactDOM from 'react-dom/client';
-import './index.css';
+import './styles/globals.css';
 import App from './App';
-import reportWebVitals from './reportWebVitals';
+import { usePatientData } from './hooks/usePatientData';
+import PatientDetails from './components/PatientDetails';
+import PatientProfile from './components/PatientProfile';
+import TopNavigation from './components/TopNavigation';
+import mainContentStyles from './styles/PatientDetails.module.css';
+import PatientList from './components/PatientList';
+
+const Home: React.FC = () => {
+  const { data, loading, error } = usePatientData();
+  const [selectedPatient, setSelectedPatient] = useState<any>(null);
+
+  React.useEffect(() => {
+    if (data && !selectedPatient) {
+      const jessicaTaylor = data.find(p => p.name === 'Jessica Taylor');
+      if (jessicaTaylor) {
+        setSelectedPatient(jessicaTaylor);
+      }
+    }
+  }, [data, selectedPatient]);
+
+  if (loading) {
+    return <div>Loading...</div>;
+  }
+
+  if (error) {
+    return <div>Error: {error}</div>;
+  }
+
+  return (
+    <>
+      <TopNavigation />
+      <div className={mainContentStyles.dashboardContainer}>
+        <PatientList 
+          patients={data} 
+          selectedPatient={selectedPatient} 
+          onSelectPatient={setSelectedPatient} 
+        />
+        <main className={mainContentStyles.mainContent}>
+          {selectedPatient ? (
+            <PatientDetails patient={selectedPatient} />
+          ) : (
+            <div>Please select a patient from the list.</div>
+          )}
+        </main>
+        {selectedPatient && <PatientProfile patient={selectedPatient} />}
+      </div>
+    </>
+  );
+};
+
+export default Home;
 
 const root = ReactDOM.createRoot(
   document.getElementById('root') as HTMLElement
 );
 root.render(
   <React.StrictMode>
-    <App />
+      <App />
   </React.StrictMode>
 );
-
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();

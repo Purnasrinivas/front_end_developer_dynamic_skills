@@ -1,0 +1,75 @@
+
+.patientList {
+    flex: 0 0 300px;
+    background-color: var(--color-background-card);
+    border-radius: var(--spacing-1);
+    padding: var(--spacing-2);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.listHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-2);
+}
+
+.searchIcon {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.patientCard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-1);
+    padding: var(--spacing-1);
+    border-radius: var(--spacing-1);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.patientCard:hover {
+    background-color: var(--color-background-light);
+}
+
+.activeCard {
+    background-color: #E6F7F5;
+    border: 1px solid #00B3A6; 
+}
+
+.cardContent {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+}
+
+.profilePic {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.patientInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.name {
+    font-weight: 500;
+    color: var(--color-text-dark);
+}
+
+.genderAge {
+    font-size: var(--font-size-small);
+    color: var(--color-text-light);
+}
+
+.dots {
+    font-size: 24px;
+    cursor: pointer;
+}

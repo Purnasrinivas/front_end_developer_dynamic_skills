@@ -1,0 +1,28 @@
+
+.labResultsContainer {
+    background-color: var(--color-background-card);
+    border-radius: var(--spacing-1);
+    padding: var(--spacing-3);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    margin-top: var(--spacing-2);
+    width: 100%;
+  }
+  
+  .labResultsContainer h3 {
+    font-size: var(--font-size-large);
+    margin-bottom: var(--spacing-2);
+  }
+  
+  .labResultItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-1) 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+  
+  .downloadIcon {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+  }

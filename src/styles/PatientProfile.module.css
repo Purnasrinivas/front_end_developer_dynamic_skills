@@ -1,0 +1,70 @@
+/* src/styles/PatientProfile.module.css */
+.patientProfile {
+    flex: 0 0 300px;
+    background-color: var(--color-background-card);
+    border-radius: var(--spacing-1);
+    padding: var(--spacing-2);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.profileSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: var(--spacing-2);
+  border-bottom: 1px solid var(--color-border);
+  width: 100%;
+}
+
+.profileImage {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: var(--spacing-2);
+}
+
+.patientProfile h3 {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+}
+
+.genderAge {
+    font-size: var(--font-size-medium);
+    color: var(--color-text-medium);
+    margin-bottom: var(--spacing-1);
+}
+
+.infoSection {
+    width: 100%;
+    margin-top: var(--spacing-2);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-1);
+}
+
+.infoRow {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    text-align: left;
+}
+
+.infoIcon {
+    width: 24px;
+    height: 24px;
+}
+
+.infoButton {
+    background-color: #00B3A6; 
+    color: white;
+    padding: var(--spacing-1) var(--spacing-2);
+    border: none;
+    border-radius: 999px;
+    margin-top: var(--spacing-2);
+    cursor: pointer;
+}

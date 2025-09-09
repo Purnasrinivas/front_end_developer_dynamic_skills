@@ -1,0 +1,196 @@
+
+.dashboardContainer {
+    display: flex;
+    min-height: 100vh;
+    padding: var(--spacing-4);
+    gap: var(--spacing-4);
+}
+
+.mainContent {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+   
+}
+
+.diagnosisHistory {
+    background-color: #F4F4F4; 
+    border-radius: var(--spacing-1);
+    padding: var(--spacing-3);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.chartTitleContainer { 
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; 
+    margin-bottom: var(--spacing-2);
+}
+
+.chartTitle h3 {
+    font-size: var(--font-size-large);
+    margin-bottom: 4px;
+}
+
+.chartTitle p {
+    font-size: var(--font-size-medium);
+    color: var(--color-text-light);
+}
+
+.lastSixMonths {
+    font-size: var(--font-size-small);
+    color: var(--color-text-medium);
+  
+}
+
+
+.chartAndSideInfo {
+    display: flex;
+    gap: 20px; 
+    align-items: flex-start;
+    margin-bottom: var(--spacing-3);
+    background-color: var(--color-background-card); 
+    padding: var(--spacing-3);
+    border-radius: var(--spacing-1);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); 
+    background-color: #F4F0FE; 
+}
+
+
+.chartContainer {
+    flex: 3; 
+    height: 300px;
+    padding-right: 20px; 
+    background-color: #F4F0FE; 
+}
+
+.sideLegend { 
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    padding-left: 20px; 
+    border-left: 1px solid var(--color-border); 
+    background-color: #F4F0FE; 
+}
+
+.legendItem {
+    display: flex;
+    flex-direction: column;
+    gap: 5px; 
+    background-color: #F4F0FE; 
+}
+
+.legendRow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.systolicDot {
+    width: 10px;
+    height: 10px;
+    background-color: #E66155;
+    border-radius: 50%;
+}
+
+.diastolicDot {
+    width: 10px;
+    height: 10px;
+    background-color: #8884d8;
+    border-radius: 50%;
+}
+
+.legendLabel {
+    font-size: var(--font-size-medium);
+    font-weight: 500;
+}
+
+.legendValue {
+    font-weight: 700;
+    font-size: var(--font-size-large);
+    margin-left: 18px; 
+}
+
+.legendLevel {
+    font-size: var(--font-size-small);
+    color: var(--color-text-medium);
+    margin-left: 18px; 
+}
+
+.vitalsSection {
+    display: flex;
+    gap: var(--spacing-2);
+    margin-top: var(--spacing-2);
+    flex-wrap: wrap;
+}
+
+.vitalCard {
+    flex: 1;
+    min-width: 200px;
+    padding: var(--spacing-2);
+    border-radius: var(--spacing-1);
+    text-align: center;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.05);
+    background-color: var(--color-background-card);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.vitalIcon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: var(--spacing-1);
+}
+
+.vitalCardNormal {
+    background-color: #E6F7F5;
+}
+
+.vitalCardHigh {
+    background-color: #FFE0F0;
+}
+
+.vitalCardLow {
+    background-color: #E8F0F7;
+}
+
+.vitalCard h3 {
+    font-size: var(--font-size-medium);
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-1);
+}
+
+.vitalCard p {
+    font-size: var(--font-size-xxl);
+    font-weight: 700;
+}
+
+.vitalCard span {
+    font-size: var(--font-size-small);
+    color: var(--color-text-medium);
+}
+
+.diagnosisListSection {
+    background-color: var(--color-background-card);
+    border-radius: var(--spacing-1);
+    padding: var(--spacing-3);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.diagnosticTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.diagnosticTable th, .diagnosticTable td {
+    text-align: left;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.diagnosticTable th {
+    font-weight: 500;
+}
